@@ -68,8 +68,8 @@ const TIDY_MODES: TidyModeMeta[] = [
 		value: "learn",
 		aliases: ["learn"],
 		label: "learn — 沉淀本会话经验",
-		description: "（把本次会话的经验写入 AGENTS.md）",
-		task: "回顾本次会话从开始到现在的全部内容，按上述指引把值得沉淀的经验写入合适的 AGENTS.md。当前会话没有值得沉淀的内容时，直接说明即可。",
+		description: "（按适用范围记录已验证、会改变后续操作的经验）",
+		task: "回顾当前会话，按上述指引验证和筛选经验，再更新适用的 AGENTS.md、项目 Skill 或文档。当前会话没有值得沉淀的内容时，直接说明即可。",
 		branchLabel: "tidy-learn",
 	},
 	{
@@ -87,7 +87,7 @@ const AGENTS_MD_LANGUAGE =
 	"语言要求：所有创建或更新的 AGENTS.md 内容（标题、章节名、条目、总结）必须使用简体中文撰写。命令、代码块、文件路径、标识符保持原样，不必翻译。";
 
 const COMPLETION_REPORT =
-	"完成后用中文简要汇报：改动/创建了哪些文件、每个文件新增或移除了哪些条目、有意跳过或标记迁移到 Skill 的内容（如有）。";
+	"完成后用中文简要汇报改动文件及条目的变化，并注明相关检查、迁移或跳过的依据。";
 
 // Branch prompt shown before init/clean runs
 const BRANCH_PROMPT = "在哪个分支运行：";
